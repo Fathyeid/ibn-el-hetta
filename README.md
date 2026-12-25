@@ -8,9 +8,9 @@
 
 ## نزّل اللعبة
 
-**[⬇ أندرويد (APK)](https://github.com/Fathyeid/ibn-el-hetta/releases/latest/download/IbnElHetta.apk)** — حوالي 90 ميجا، أندرويد 7 أو أحدث
+**[⬇ أندرويد (APK)](https://github.com/Fathyeid/ibn-el-hetta/raw/main/download/IbnElHetta.apk)** — حوالي 90 ميجا، أندرويد 7 أو أحدث
 
-**[⬇ ويندوز (ZIP)](https://github.com/Fathyeid/ibn-el-hetta/releases/latest/download/IbnElHetta-Windows.zip)** — حوالي 61 ميجا، ويندوز 10 أو 11 (64 بت)
+**[⬇ ويندوز (ZIP)](https://github.com/Fathyeid/ibn-el-hetta/raw/main/download/IbnElHetta-Windows.zip)** — حوالي 61 ميجا، ويندوز 10 أو 11 (64 بت)
 
 ### التثبيت
 - **أندرويد:** افتح الملف بعد ما ينزل، اسمح بالتثبيت من مصدر غير معروف، ودوس تثبيت.
